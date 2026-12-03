@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-12-03)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`a17b5d6`](https://github.com/stdlib-js/stdlib/commit/a17b5d605ddc460c0fadd4ec84bf559c2e6b1080) - **docs:** fix README equation in `stats/base/dists/halfnormal/entropy` [(#16229)](https://github.com/stdlib-js/stdlib/pull/16229) _(by Prashant Kumar Yadav)_
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`ada926b`](https://github.com/stdlib-js/stdlib/commit/ada926b70c63627901f78086f56ed63511f3fdcc) - **test:** migrate `stats/base/dists/halfnormal/entropy` to ULP-based assertions [(#14612)](https://github.com/stdlib-js/stdlib/pull/14612) _(by Athan Reines)_
 -   [`f59b324`](https://github.com/stdlib-js/stdlib/commit/f59b324c3c652580e17c4c4baae8168faab8af8c) - **docs:** fix typos and copy-paste errors in `stats` TypeScript declarations [(#12482)](https://github.com/stdlib-js/stdlib/pull/12482) _(by Philipp Burckhardt, Athan Reines)_
 
@@ -25,10 +27,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Prashant Kumar Yadav
 
 </section>
 
